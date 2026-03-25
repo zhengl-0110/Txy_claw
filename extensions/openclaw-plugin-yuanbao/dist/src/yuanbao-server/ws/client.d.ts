@@ -1,0 +1,66 @@
+import type { WsClientCallbacks, WsClientConfig, WsClientState, WsConnectionConfig, WsSendMessageResponse, WsSendC2CMessageData, WsSendGroupMessageData, WsQueryGroupInfoData, WsQueryGroupInfoResponse, WsGetGroupMemberListData, WsGetGroupMemberListResponse } from './types.js';
+import type { LogSink } from '../../logger.js';
+export declare const BIZ_CMD: {
+    readonly SendC2CMessage: "send_c2c_message";
+    readonly SendGroupMessage: "send_group_message";
+    readonly QueryGroupInfo: "query_group_info";
+    readonly GetGroupMemberList: "get_group_member_list";
+};
+export declare class YuanbaoWsClient {
+    private connectionConfig;
+    private readonly clientConfig;
+    private readonly callbacks;
+    private readonly log;
+    private ws;
+    private state;
+    private connectId;
+    private heartbeatIntervalS;
+    private heartbeatTimer;
+    private heartbeatAckReceived;
+    private lastHeartbeatAt;
+    private heartbeatTimeoutCount;
+    private reconnectAttempts;
+    private reconnectTimer;
+    private abortController;
+    private disposed;
+    private pendingRequests;
+    constructor(params: {
+        connection: WsConnectionConfig;
+        config?: WsClientConfig;
+        callbacks?: WsClientCallbacks;
+        log?: LogSink;
+    });
+    updateAuth(auth: WsConnectionConfig['auth']): void;
+    connect(): void;
+    disconnect(): void;
+    getState(): WsClientState;
+    getConnectId(): string | null;
+    sendBinary(data: Uint8Array): boolean;
+    sendAndWait(cmd: string, module: string, data: Uint8Array, timeoutMs?: number): Promise<WsSendMessageResponse>;
+    sendC2CMessage(data: WsSendC2CMessageData): Promise<WsSendMessageResponse>;
+    sendGroupMessage(data: WsSendGroupMessageData): Promise<WsSendMessageResponse>;
+    sendAndWaitWith<T>(cmd: string, module: string, data: Uint8Array, decoder: (data: Uint8Array | ArrayBuffer, msgId: string) => T | null, timeoutMs?: number): Promise<T>;
+    queryGroupInfo(data: WsQueryGroupInfoData): Promise<WsQueryGroupInfoResponse>;
+    getGroupMemberList(data: WsGetGroupMemberListData): Promise<WsGetGroupMemberListResponse>;
+    private doConnect;
+    private onMessage;
+    private handleConnMsg;
+    private onResponse;
+    private sendAuthBind;
+    private tryAuthFailedRefresh;
+    private retryAuthRefreshAfterDelay;
+    private onAuthBindResponse;
+    private startHeartbeat;
+    private stopHeartbeat;
+    private scheduleNextPingCheck;
+    private sendPing;
+    private onPingResponse;
+    private onPush;
+    private onBusinessResponse;
+    private getReconnectDelay;
+    private scheduleReconnect;
+    private setState;
+    private closeCurrentWs;
+    private cleanup;
+}
+//# sourceMappingURL=client.d.ts.map

@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.11",
+    "lastTouchedAt": "2026-03-21T16:08:53.003Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-21T16:04:42.707Z",
+    "lastRunVersion": "2026.3.11",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/root/.openclaw/workspace",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "model": {
+        "primary": "tencentcodingplan/tc-code-latest"
+      }
+    }
+  },
+  "tools": {
+    "profile": "full",
+    "deny": [
+      "browser",
+      "web_search",
+      "web_fetch"
+    ]
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "gateway": {
+    "port": 35226,
+    "mode": "local",
+    "bind": "loopback",
+    "controlUi": {
+      "allowedOrigins": [
+        "http://43.128.116.163:35226"
+      ],
+      "allowInsecureAuth": false,
+      "dangerouslyDisableDeviceAuth": false,
+      "basePath": "/gz4qyl"
+    },
+    "auth": {
+      "mode": "token",
+      "token": "c12e4291733410f2ef39fd8493d6338161a75d05738d0da1"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "npm"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "feishu": {
+        "enabled": true
+      },
+      "openclaw-qqbot": {
+        "enabled": true
+      },
+      "ddingtalk": {
+        "enabled": true
+      },
+      "wecom": {
+        "enabled": true
+      },
+      "adp-openclaw": {
+        "enabled": true
+      },
+      "openclaw-plugin-yuanbao": {
+        "enabled": true
+      },
+      "openclaw-weixin": {
+        "enabled": true
+      }
+    },
+    "installs": {
+      "openclaw-qqbot": {
+        "source": "npm",
+        "spec": "@tencent-connect/openclaw-qqbot@1.6.3",
+        "installPath": "/root/.openclaw/extensions/openclaw-qqbot",
+        "version": "1.6.3",
+        "resolvedName": "@tencent-connect/openclaw-qqbot",
+        "resolvedVersion": "1.6.3",
+        "resolvedSpec": "@tencent-connect/openclaw-qqbot@1.6.3",
+        "integrity": "sha512-RT1THKrA4JJAYldtSRKj75CjzlLao+eNO7nXwnmnbuzwX8uQ/ABjibHoRH+H4VM0/mblwNlxLGRD+lCgbTPikA==",
+        "shasum": "c2eac50eb2b82d8549e3ce82e26d8e6a940b8b4f",
+        "resolvedAt": "2026-03-21T16:05:29.542Z",
+        "installedAt": "2026-03-21T16:06:42.283Z"
+      },
+      "ddingtalk": {
+        "source": "npm",
+        "spec": "@largezhou/ddingtalk",
+        "installPath": "/root/.openclaw/extensions/ddingtalk",
+        "version": "1.4.2",
+        "resolvedName": "@largezhou/ddingtalk",
+        "resolvedVersion": "1.4.2",
+        "resolvedSpec": "@largezhou/ddingtalk@1.4.2",
+        "integrity": "sha512-yww97TSQsKjVFynngwBqMAVB5EwAgToyJh25vsSm8qIsKxjeGc6Cl1BWqahojPT5+ZZJmlA1ADPQXkHQ0ENrQA==",
+        "shasum": "e33f103423b0af331761ea4d5cd908ea6275fc1f",
+        "resolvedAt": "2026-03-21T16:06:50.268Z",
+        "installedAt": "2026-03-21T16:06:59.943Z"
+      },
+      "wecom": {
+        "source": "npm",
+        "spec": "@mocrane/wecom",
+        "installPath": "/root/.openclaw/extensions/wecom",
+        "version": "2026.3.20",
+        "resolvedName": "@mocrane/wecom",
+        "resolvedVersion": "2026.3.20",
+        "resolvedSpec": "@mocrane/wecom@2026.3.20",
+        "integrity": "sha512-tAoN4TpC/VpR/NDrEwSD414WQ7N4NCppLOyLo9feqJ1S+WCW1fIHVNkzFU70x6CGDPqzpYFisIt/fKKf12OdMA==",
+        "shasum": "5ebe7bdf6fe9653997ed6bfba6d80984038fa5eb",
+        "resolvedAt": "2026-03-21T16:07:08.515Z",
+        "installedAt": "2026-03-21T16:07:41.244Z"
+      },
+      "adp-openclaw": {
+        "source": "npm",
+        "spec": "adp-openclaw",
+        "installPath": "/root/.openclaw/extensions/adp-openclaw",
+        "version": "0.0.69",
+        "resolvedName": "adp-openclaw",
+        "resolvedVersion": "0.0.69",
+        "resolvedSpec": "adp-openclaw@0.0.69",
+        "integrity": "sha512-9L5LOQkTe1seu4Yy1y2aPE1ObIZR+yumyJlU+xH+I+7ZxZYC8VVJTaRhYnX/0sLQ7JP4b1Zz0lOvtQfTJ1kypQ==",
+        "shasum": "b0a88a25b8e620a9979ebccdffb8ab6eabdd7e80",
+        "resolvedAt": "2026-03-21T16:07:50.317Z",
+        "installedAt": "2026-03-21T16:07:51.956Z"
+      },
+      "openclaw-plugin-yuanbao": {
+        "source": "npm",
+        "spec": "openclaw-plugin-yuanbao",
+        "installPath": "/root/.openclaw/extensions/openclaw-plugin-yuanbao",
+        "version": "1.0.10",
+        "resolvedName": "openclaw-plugin-yuanbao",
+        "resolvedVersion": "1.0.10",
+        "resolvedSpec": "openclaw-plugin-yuanbao@1.0.10",
+        "integrity": "sha512-d7GtDF2QouxcBXbFirR0oVUMNq5Zouq5zBIszzgRWhWFwhf1wdqBf3FaVobwAhI/6nrfpCGNLNLNk11RPW5ctw==",
+        "shasum": "c7f201fdcde552ffc17916c8c0d537715f3eb675",
+        "resolvedAt": "2026-03-21T16:07:59.526Z",
+        "installedAt": "2026-03-21T16:08:30.195Z"
+      },
+      "openclaw-weixin": {
+        "source": "npm",
+        "spec": "@tencent-weixin/openclaw-weixin",
+        "installPath": "/root/.openclaw/extensions/openclaw-weixin",
+        "version": "1.0.2",
+        "resolvedName": "@tencent-weixin/openclaw-weixin",
+        "resolvedVersion": "1.0.2",
+        "resolvedSpec": "@tencent-weixin/openclaw-weixin@1.0.2",
+        "integrity": "sha512-kYPEowHB/0VWt9nQFee/AS6Fb+jbnu38wjkgZDBdKTuJoBL0IBW2obQ0ymgFKBFJJL9rDwnFrb/17ORGZD/X8Q==",
+        "shasum": "244baf0a873683a9c350d0f0b5bc055c07b0eb39",
+        "resolvedAt": "2026-03-21T16:08:39.387Z",
+        "installedAt": "2026-03-21T16:08:51.082Z"
+      }
+    }
+  },
+  "channels": {
+    "wecom": {
+      "enabled": true,
+      "bot": {
+        "connectionMode": "websocket",
+        "botId": "aibzdNT6xhOk4H1UJV7Jl50zoGUThjAFiDH",
+        "secret": "qj5EkNQUw4lqbO8cYs0nxFUI82YhW2sZhT2c8CDe5PM",
+        "streamPlaceholderContent": "正在思考...",
+        "welcomeText": "你好！我是 AI 助手",
+        "dm": {
+          "policy": "open"
+        }
+      }
+    }
+  },
+  "models": {
+    "providers": {
+      "tencentcodingplan": {
+        "baseUrl": "https://api.lkeap.cloud.tencent.com/coding/v3",
+        "apiKey": "sk-sp-QdMBfWjPpLgm9F7fhorbgdVp2EYwppUAV4tZjrfhEuRP4Wrf",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "tc-code-latest",
+            "name": "自动"
+          },
+          {
+            "id": "hunyuan-2.0-instruct",
+            "name": "Tencent HY 2.0 Instruct"
+          },
+          {
+            "id": "hunyuan-2.0-thinking",
+            "name": "Tencent HY 2.0 Think"
+          },
+          {
+            "id": "hunyuan-t1",
+            "name": "Hunyuan-T1"
+          },
+          {
+            "id": "hunyuan-turbos",
+            "name": "Hunyuan-TurboS"
+          },
+          {
+            "id": "minimax-m2.5",
+            "name": "MiniMax-M2.5"
+          },
+          {
+            "id": "kimi-k2.5",
+            "name": "Kimi-K2.5"
+          },
+          {
+            "id": "glm-5",
+            "name": "GLM-5"
+          }
+        ]
+      }
+    },
+    "mode": "merge"
+  }
+}

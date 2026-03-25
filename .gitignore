@@ -1,0 +1,17 @@
+cat > /root/.openclaw/.gitignore << 'EOF'
+# 日志
+logs/
+
+# 备份文件
+*.bak
+*.bak.*
+
+# 缓存与运行时
+.cache/
+devices/
+cron/
+
+# 敏感信息
+identity/
+update-check.json
+EOF
