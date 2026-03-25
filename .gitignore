@@ -27,7 +27,9 @@ extensions/
 
 # 会话记录（运行时数据）
 agents/main/sessions/
+#扩展
+extensions
 
 # 画布临时文件
 canvas/
-EOF
+EOFextensions/
