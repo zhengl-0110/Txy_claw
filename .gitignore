@@ -1,4 +1,4 @@
-cat > /root/.openclaw/.gitignore << 'EOF'
+cd /root/.openclaw && git rm -r --cached extensions/ agents/main/sessions/ canvas/ && cat > .gitignore << 'EOF'
 # 日志
 logs/
 
@@ -22,7 +22,12 @@ update-check.json
 **/*.sqlite
 **/*.db
 
-# 编译产物
-**/dist/
-**/build/
+# 插件源码（OpenClaw 自动管理，不需要版本控制）
+extensions/
+
+# 会话记录（运行时数据）
+agents/main/sessions/
+
+# 画布临时文件
+canvas/
 EOF
