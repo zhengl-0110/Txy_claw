@@ -14,4 +14,15 @@ cron/
 # 敏感信息
 identity/
 update-check.json
+
+# Node 依赖包
+**/node_modules/
+
+# 数据库文件
+**/*.sqlite
+**/*.db
+
+# 编译产物
+**/dist/
+**/build/
 EOF
